@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenDPP</title>
+  <meta name="description" content="OpenDPP — coming soon.">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#111827">
+  <link rel="icon" type="image/svg+xml" href="/public/images/opendpp-bimi.svg">
+  <style>
+    /* The portal's own palette (opendpp-node portal/src/tokens.generated.css): dark by default,
+       light when the visitor's system asks for it. */
+    :root {
+      --bg: oklch(18.31% 0.0309 263.38);
+      --ink: oklch(94.24% 0.0138 247.97);
+      --ink-muted: oklch(71.07% 0.0351 256.79);
+      --accent: rgb(16 185 129);
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: oklch(97% 0.004 264);
+        --ink: oklch(21% 0.015 264);
+        --ink-muted: oklch(46% 0.02 264);
+        --accent: rgb(0 124 72);
+      }
+    }
+    * { box-sizing: border-box; margin: 0; }
+    html, body { height: 100%; }
+    body {
+      display: grid;
+      place-items: center;
+      padding: 16px;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    main { display: flex; flex-direction: column; align-items: center; gap: 20px; text-align: center; }
+    .mark { width: 96px; height: 96px; border-radius: 22px; overflow: hidden; display: block; }
+    h1 { font-size: clamp(2.25rem, 6vw, 3.5rem); font-weight: 700; letter-spacing: -0.02em; line-height: 1.1; }
+    p {
+      font-size: 1rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+    p::before {
+      content: "";
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      margin-right: 10px;
+      border-radius: 50%;
+      background: var(--accent);
+      vertical-align: middle;
+      transform: translateY(-1px);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <svg class="mark" viewBox="0 0 64 64" role="img" aria-label="OpenDPP logo" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="odpp" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+          <stop offset="0" stop-color="#10B981"/>
+          <stop offset="1" stop-color="#3B82F6"/>
+        </linearGradient>
+      </defs>
+      <rect width="64" height="64" fill="url(#odpp)"/>
+      <circle cx="32" cy="32" r="14" fill="none" stroke="#FFFFFF" stroke-width="3.5"/>
+      <circle cx="32" cy="32" r="5" fill="#FFFFFF"/>
+      <circle cx="32" cy="18" r="3.5" fill="#FFFFFF"/>
+      <circle cx="44.1" cy="39" r="3.5" fill="#FFFFFF"/>
+      <circle cx="19.9" cy="39" r="3.5" fill="#FFFFFF"/>
+    </svg>
+    <h1>OpenDPP</h1>
+    <p>Coming soon</p>
+  </main>
+</body>
+</html>

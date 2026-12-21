@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.2" baseProfile="tiny-ps" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>OpenDPP</title>
+  <defs>
+    <linearGradient id="odpp" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#10B981"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="64" height="64" fill="url(#odpp)"/>
+  <circle cx="32" cy="32" r="14" fill="none" stroke="#FFFFFF" stroke-width="3.5"/>
+  <circle cx="32" cy="32" r="5" fill="#FFFFFF"/>
+  <circle cx="32" cy="18" r="3.5" fill="#FFFFFF"/>
+  <circle cx="44.1" cy="39" r="3.5" fill="#FFFFFF"/>
+  <circle cx="19.9" cy="39" r="3.5" fill="#FFFFFF"/>
+</svg>
